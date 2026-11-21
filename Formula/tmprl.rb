@@ -1,25 +1,25 @@
 class Tmprl < Formula
-  desc "Temporal TUI that takes you from a history event to the code behind it: workflows, histories, payloads and schedules from the terminal"
+  desc "Temporal TUI: workflows, histories, payloads and schedules, and the code behind each event"
   homepage "https://github.com/arisros/tmprl"
-  version "0.5.0"
+  version "0.6.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/arisros/tmprl/releases/download/v0.5.0/tmprl-aarch64-apple-darwin.tar.xz"
-      sha256 "1ff81dafba3cf5902aa357af42a9c7cdf8c97d0ed37302b70cd53c9dbe38803a"
+      url "https://github.com/arisros/tmprl/releases/download/v0.6.0/tmprl-aarch64-apple-darwin.tar.xz"
+      sha256 "b23bb751f5578bb7b4d4fe6746a898961dd4ae9aa35790f96c3233b94557cd4e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/arisros/tmprl/releases/download/v0.5.0/tmprl-x86_64-apple-darwin.tar.xz"
-      sha256 "e5396ebd51460ceb9ad6102e72f7bcf9182c843b1dc750bb0230651e9af80ad2"
+      url "https://github.com/arisros/tmprl/releases/download/v0.6.0/tmprl-x86_64-apple-darwin.tar.xz"
+      sha256 "50b4be99ae3924b0676d2b47ded84694b476eb4fd472b75d07c3056b1504bc51"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/arisros/tmprl/releases/download/v0.5.0/tmprl-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ad8a2d8b2882bb1965e45b64990649448f1e680d7a8670888f9fb14652472048"
+      url "https://github.com/arisros/tmprl/releases/download/v0.6.0/tmprl-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "488f66590fd0784def871a060d75ea891ba9718e43719be191c62378ee75a980"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/arisros/tmprl/releases/download/v0.5.0/tmprl-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "ffb8545085500fdac7a1900bbb535eb17a9873e1ba6cfe6358ffbeb8e7f5bb30"
+      url "https://github.com/arisros/tmprl/releases/download/v0.6.0/tmprl-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "73460a6224145182464c35328f710b30e302879724f5966c6cbd6871940ceace"
     end
   end
   license "MIT"
