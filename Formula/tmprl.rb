@@ -1,25 +1,25 @@
 class Tmprl < Formula
   desc "Temporal TUI: workflows, histories, payloads and schedules, and the code behind each event"
   homepage "https://github.com/arisros/tmprl"
-  version "0.6.0"
+  version "0.7.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/arisros/tmprl/releases/download/v0.6.0/tmprl-aarch64-apple-darwin.tar.xz"
-      sha256 "b23bb751f5578bb7b4d4fe6746a898961dd4ae9aa35790f96c3233b94557cd4e"
+      url "https://github.com/arisros/tmprl/releases/download/v0.7.0/tmprl-aarch64-apple-darwin.tar.xz"
+      sha256 "0bc0d0a35de0b05aa4bdf3677ecf56d0064f21c561e5e1cf704ccac9f9bc64f4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/arisros/tmprl/releases/download/v0.6.0/tmprl-x86_64-apple-darwin.tar.xz"
-      sha256 "50b4be99ae3924b0676d2b47ded84694b476eb4fd472b75d07c3056b1504bc51"
+      url "https://github.com/arisros/tmprl/releases/download/v0.7.0/tmprl-x86_64-apple-darwin.tar.xz"
+      sha256 "5442b873517266a6c5661106a590d8e63d4278120f3adce6f29b60b06f9ea55e"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/arisros/tmprl/releases/download/v0.6.0/tmprl-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "488f66590fd0784def871a060d75ea891ba9718e43719be191c62378ee75a980"
+      url "https://github.com/arisros/tmprl/releases/download/v0.7.0/tmprl-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "0af0426558a878082456aa2ce7541c347ce5d3b2e43cc2e20809aecb34679b8c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/arisros/tmprl/releases/download/v0.6.0/tmprl-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "73460a6224145182464c35328f710b30e302879724f5966c6cbd6871940ceace"
+      url "https://github.com/arisros/tmprl/releases/download/v0.7.0/tmprl-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3d3cc9f0c4d8313c968242a059e5a33de69c3b48e90c5ff83c5e0f7befe673b1"
     end
   end
   license "MIT"
